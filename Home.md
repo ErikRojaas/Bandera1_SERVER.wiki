@@ -1,1 +1,1 @@
-Welcome to the Bandera1_SERVER wiki!
+Bienvenido a la Wiki de Bandera1!
