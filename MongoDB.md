@@ -11,10 +11,12 @@ Almacena información de los jugadores:
 |------------|---------|------------------------------------------|
 | `idUsuario`| Integer | Id del usuario                           |
 | `username` | String  | Nombre del jugador                       |
+| `email`    | String  | Correo del jugador                       |
+| `telefono` | String  | Telefono del jugador                     |
 | `pais`     | String  | País del jugador                         |
 | `fecha`    | Dare    | Fecha de la partida                      |
-| `idPartida`| Integer | Id de la partida jugada                  |
-| `equipo`   | String  | Nombre del equipo al que pertenece       |
+| `nPartidas`| Integer | Numero de partidas jugadas               |
+| `ganadas`  | Integer | Numero de partidas ganadas               |
 
 <br><br>
 ---
