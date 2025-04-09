@@ -43,7 +43,7 @@ Se establecerá un sistema dinámico de puntuación basado en acciones clave dur
 |---------------------------------------------|-------------------------|
 | Abrir puerta con llave                      | +10 puntos              |
 | Tiempo controlando la bandera               | +1 punto por segundo    |
-| Captura de bandera (devuelta a base)        | +50 puntos              |
+| Captura de bandera                          | +50 puntos              |
 | Devolver bandera a base                     | x2 puntos               |
 
 <br><br><br>
