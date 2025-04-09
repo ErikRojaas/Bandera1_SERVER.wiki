@@ -16,7 +16,7 @@ Almacena información de los jugadores:
 | `pais`     | String  | País del jugador                         |
 | `fecha`    | Dare    | Fecha de creacion                        |
 | `nPartidas`| Integer | Numero de partidas jugadas               |
-| `ganadas`  | Integer | Numero de partidas ganadas               |
+| `victorias`| Integer | Numero de partidas ganadas               |
 
 <br><br>
 ---
