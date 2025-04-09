@@ -14,7 +14,7 @@ Almacena información de los jugadores:
 | `email`    | String  | Correo del jugador                       |
 | `telefono` | String  | Telefono del jugador                     |
 | `pais`     | String  | País del jugador                         |
-| `fecha`    | Dare    | Fecha de la partida                      |
+| `fecha`    | Dare    | Fecha de creacion                        |
 | `nPartidas`| Integer | Numero de partidas jugadas               |
 | `ganadas`  | Integer | Numero de partidas ganadas               |
 
