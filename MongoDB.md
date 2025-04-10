@@ -56,6 +56,7 @@ Contendrá datos sobre los equipos:
 |---------------------|----------|-----------------------------------------------------------|
 | `idEquipo`          | Integer  | Id de la partida jugada                                   |
 | `victorias`         | Integer  | Número total de victorias del equipo                      |
+| `derrotas`          | Integer  | Número total de derrotas del equipo                       |
 | `totalPuntos`       | Integer  | Puntos totales obtenidos en todas las partidas            |
 | `promedioPuntos`    | Integer  | Promedio de puntos por partida                            |
 | `totalJugadores`    | Integer  | Número total de jugadores que han jugado en el equipo     |
