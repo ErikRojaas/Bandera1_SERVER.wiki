@@ -94,7 +94,7 @@ Se establecerá un sistema dinámico de puntuación basado en acciones clave dur
 | Tiempo controlando la bandera               | +1 punto por segundo    |
 | Captura de bandera                          | +50 puntos              |
 | Devolver bandera a base                     | x2 puntos               |
-| Eliminar a un rival                         | 15 puntos               |
+| Eliminar a un rival                         | +15 puntos              |
 | Muerte del jugador                          | -15 puntos              |
 
 <br><br><br>
