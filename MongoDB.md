@@ -35,6 +35,7 @@ Contendrá el historial de partidas jugadas:
 | `idPartida`         | Integer  | Id de la partida jugada                                   |
 | `fecha`             | Date     | Fecha y hora de la partida                                |
 | `totalPuntos`       | Integer  | Puntos totales obtenidos                                  |
+| `puntosGanador`     | Integer  | Puntos obtenidos por el equipo ganador                    |
 | `jugadores`         | Integer  | Número total de jugadores en la partida                   |
 | `idEquipoGanador`   | Integer  | Id del equipo ganador de la partida                       |
 | `muertesTotales`    | Integer  | Número de muertes totales de jugadores                    |
@@ -59,6 +60,24 @@ Contendrá datos sobre los equipos:
 | `promedioPuntos`    | Integer  | Promedio de puntos por partida                            |
 | `totalJugadores`    | Integer  | Número total de jugadores que han jugado en el equipo     |
 
+
+
+<br><br>
+---
+<br>
+
+### Jugadores y Equipos
+
+Contendrá la relación sobre los equipos y jugadores:
+
+| Campo               | Tipo     | Descripción                                               |
+|---------------------|----------|-----------------------------------------------------------|
+| `idJugadorEquipo`   | Integer  | Id del registro                                           |
+| `idJugador`         | Integer  | Id del jugador                                            |
+| `idEquipo`          | Integer  | Id del equipo en el que juega el jugador                  |
+| `idPartida`         | Integer  | Id de la partida en la que ha jugado en ese equipo        |
+| `ganada`            | boolean  | Guarda si el jugador ha ganado la partida                 |
+| `puntos`            | Integer  | Guarda los puntos del equipo en esa partida               |
 
 
 <br><br>
