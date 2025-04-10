@@ -12,15 +12,15 @@ Almacena información de los jugadores:
 | `idUsuario`     | Integer | Id del usuario                                              |
 | `username`      | String  | Nombre del jugador                                          |
 | `email`         | String  | Correo del jugador                                          |
-| `telefono`      | String  | Telefono del jugador                                        |
+| `telefono`      | String  | Teléfono del jugador                                        |
 | `pais`          | String  | País del jugador                                            |
-| `fechaRegistro` | Dare    | Fecha de creacion del usuario                               |
-| `nPartidas`     | Integer | Numero de partidas jugadas                                  |
-| `victorias`     | Integer | Numero de partidas ganadas                                  |
-| `derrotas`      | Integer | Numero de partidas perdidas                                 |
-| `muertes`       | Integer | Numero de veces que el usuario ha muerto                    |
-| `bajas`         | Integer | Numero de jugadores que ha matado el usuario                |
-| `banderasABase` | Integer | Numero de veces que el usuario ha llevado la bandera a base |
+| `fechaRegistro` | Dare    | Fecha de creación del usuario                               |
+| `nPartidas`     | Integer | Número de partidas jugadas                                  |
+| `victorias`     | Integer | Número de partidas ganadas                                  |
+| `derrotas`      | Integer | Número de partidas perdidas                                 |
+| `muertes`       | Integer | Número de veces que el usuario ha muerto                    |
+| `bajas`         | Integer | Número de jugadores que ha matado el usuario                |
+| `banderasABase` | Integer | Número de veces que el usuario ha llevado la bandera a base |
 
 <br><br>
 ---
