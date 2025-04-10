@@ -7,16 +7,20 @@ Se crearán dos colecciones principales en MongoDB que almacenarán los datos es
 
 Almacena información de los jugadores:
 
-| Campo      | Tipo    | Descripción                              |
-|------------|---------|------------------------------------------|
-| `idUsuario`| Integer | Id del usuario                           |
-| `username` | String  | Nombre del jugador                       |
-| `email`    | String  | Correo del jugador                       |
-| `telefono` | String  | Telefono del jugador                     |
-| `pais`     | String  | País del jugador                         |
-| `fecha`    | Dare    | Fecha de creacion                        |
-| `nPartidas`| Integer | Numero de partidas jugadas               |
-| `victorias`| Integer | Numero de partidas ganadas               |
+| Campo           | Tipo    | Descripción                                                 |
+|-----------------|---------|-------------------------------------------------------------|
+| `idUsuario`     | Integer | Id del usuario                                              |
+| `username`      | String  | Nombre del jugador                                          |
+| `email`         | String  | Correo del jugador                                          |
+| `telefono`      | String  | Telefono del jugador                                        |
+| `pais`          | String  | País del jugador                                            |
+| `fechaRegistro` | Dare    | Fecha de creacion del usuario                               |
+| `nPartidas`     | Integer | Numero de partidas jugadas                                  |
+| `victorias`     | Integer | Numero de partidas ganadas                                  |
+| `derrotas`      | Integer | Numero de partidas perdidas                                 |
+| `muertes`       | Integer | Numero de veces que el usuario ha muerto                    |
+| `bajas`         | Integer | Numero de jugadores que ha matado el usuario                |
+| `banderasABase` | Integer | Numero de veces que el usuario ha llevado la bandera a base |
 
 <br><br>
 ---
@@ -26,13 +30,36 @@ Almacena información de los jugadores:
 
 Contendrá el historial de partidas jugadas:
 
-| Campo               | Tipo     | Descripción                                         |
-|---------------------|----------|-----------------------------------------------------|
-| `idPartida`         | Integer  | Id de la partida jugada                             |
-| `fecha`             | Date     | Fecha y hora de la partida                          |
-| `puntuacion`        | Integer  | Puntos totales obtenidos                            |
-| `jugadores`         | Integer  | Número total de jugadores en la partida             |
-| `equipoGanador`     | String   | Nombre del equipo ganador de la partida             |
+| Campo               | Tipo     | Descripción                                               |
+|---------------------|----------|-----------------------------------------------------------|
+| `idPartida`         | Integer  | Id de la partida jugada                                   |
+| `fecha`             | Date     | Fecha y hora de la partida                                |
+| `totalPuntos`       | Integer  | Puntos totales obtenidos                                  |
+| `jugadores`         | Integer  | Número total de jugadores en la partida                   |
+| `idEquipoGanador`   | Integer  | Id del equipo ganador de la partida                       |
+| `muertesTotales`    | Integer  | Número de muertes totales de jugadores                    |
+| `banderasABaseTotal`| Integer  | Número total de veces que se ha llevado la bandera a base |
+| `espectadores`      | Integer  | Número de espectadores totales                            |
+
+
+
+<br><br>
+---
+<br>
+
+### Equipos
+
+Contendrá datos sobre los equipos:
+
+| Campo               | Tipo     | Descripción                                               |
+|---------------------|----------|-----------------------------------------------------------|
+| `idEquipo`          | Integer  | Id de la partida jugada                                   |
+| `victorias`         | Integer  | Número total de victorias del equipo                      |
+| `totalPuntos`       | Integer  | Puntos totales obtenidos en todas las partidas            |
+| `promedioPuntos`    | Integer  | Promedio de puntos por partida                            |
+| `totalJugadores`    | Integer  | Número total de jugadores que han jugado en el equipo     |
+
+
 
 <br><br>
 ---
