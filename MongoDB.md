@@ -21,6 +21,7 @@ Almacena información de los jugadores:
 | `muertes`       | Integer | Número de veces que el usuario ha muerto                    |
 | `bajas`         | Integer | Número de jugadores que ha matado el usuario                |
 | `banderasABase` | Integer | Número de veces que el usuario ha llevado la bandera a base |
+| `validated`     | Boolean | Booleano que muestra si el usuario está validado o no       |
 
 <br><br>
 ---
